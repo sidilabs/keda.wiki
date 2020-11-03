@@ -62,3 +62,4 @@ kubectl create deployment custom-keda --image=mendessidi/keda:0.0.1 -n m-mendes
 ```
 kubectl get po -n m-mendes
 ```
+> Note: Make sure you are using your own personal namespace using the flag -n
